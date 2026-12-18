@@ -1,0 +1,430 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>OrderLens | The order that adds up</title>
+    <style>
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: #eff3fa;
+        color: #142440;
+        font:
+          18px/1.55 -apple-system,
+          BlinkMacSystemFont,
+          Arial,
+          sans-serif;
+      }
+      main {
+        width: min(1100px, 96%);
+        margin: auto;
+      }
+      nav,
+      section {
+        padding: 4% 6%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 28px;
+      }
+      nav {
+        padding: 20px 0;
+        font-size: 15px;
+      }
+      a {
+        color: #294ede;
+      }
+      nav img {
+        vertical-align: middle;
+        width: 34px;
+        margin-right: 9px;
+      }
+      section {
+        background: white;
+        min-height: 550px;
+        margin-bottom: 24px;
+        border-radius: 18px;
+        position: relative;
+      }
+      article {
+        width: 57%;
+      }
+      aside {
+        width: 38%;
+      }
+      h1 {
+        font-size: clamp(36px, 4.4vw, 62px);
+        letter-spacing: -0.055em;
+        line-height: 1.04;
+        margin: 26px 0;
+      }
+      h2 {
+        font-size: clamp(32px, 3.3vw, 49px);
+        line-height: 1.09;
+        letter-spacing: -0.045em;
+        margin: 22px 0;
+      }
+      small {
+        font-size: 14px;
+        line-height: 1.5;
+        display: block;
+        color: #526581;
+      }
+      strong {
+        letter-spacing: 0.08em;
+        font-size: 14px;
+        color: #3054e8;
+      }
+      b {
+        font-size: clamp(32px, 4vw, 58px);
+        display: block;
+        letter-spacing: -0.055em;
+        line-height: 1.2;
+      }
+      aside div {
+        padding: 15px 0;
+        border-bottom: 1px solid #cfdbf1;
+      }
+      section:first-of-type,
+      section:last-of-type {
+        background: #102345;
+        color: white;
+      }
+      section:is(:first-of-type, :last-of-type) :is(small, strong, a) {
+        color: #b3cafc;
+      }
+      section:last-of-type aside {
+        line-height: 1.6;
+      }
+      p {
+        margin: 12px 0 22px;
+      }
+      input {
+        width: 75px;
+        padding: 8px;
+        font: inherit;
+        display: block;
+        font-weight: 600;
+        border: 1px solid #c4cee0;
+        border-radius: 7px;
+        color: #193794;
+      }
+      form {
+        display: flex;
+        gap: 13px;
+        flex-wrap: wrap;
+        margin: 20px 0;
+      }
+      label {
+        font-size: 14px;
+      }
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        font-size: 17px;
+      }
+      td,
+      th {
+        text-align: left;
+        padding: 13px 7px;
+        border-bottom: 1px solid #d9e1f4;
+      }
+      td:last-child {
+        text-align: right;
+        font-weight: bold;
+      }
+      .full {
+        width: 100%;
+      }
+      .accent {
+        color: #3158ed;
+      }
+      .mainlink {
+        display: inline-block;
+        text-decoration: none;
+        font-weight: 600;
+        border-bottom: 2px solid currentColor;
+      }
+      @media (max-width: 780px) {
+        section {
+          flex-direction: column;
+          align-items: stretch;
+          min-height: auto;
+          padding: 32px 20px;
+        }
+        article,
+        aside {
+          width: auto;
+        }
+        body {
+          font-size: 16px;
+        }
+        table {
+          font-size: 13px;
+        }
+      }
+      @page {
+        size: 12in 6.75in;
+        margin: 0;
+      }
+      @media print {
+        body {
+          -webkit-print-color-adjust: exact;
+          background: white;
+        }
+        nav,
+        .mainlink {
+          display: none;
+        }
+        main {
+          width: 100%;
+        }
+        section {
+          display: flex;
+          flex-direction: row;
+          align-items: center;
+          break-after: page;
+          border-radius: 0;
+          margin: 0;
+          height: 6.75in;
+          padding: 5% 7%;
+        }
+        article {
+          width: 57%;
+        }
+        aside {
+          width: 38%;
+        }
+        h1 {
+          font-size: 60px;
+        }
+        h2 {
+          font-size: 47px;
+        }
+        b {
+          font-size: 52px;
+        }
+        section:last-of-type {
+          break-after: auto;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <nav>
+        <div><img src="./mark.svg" alt="" />OrderLens</div>
+        <a href="./evidence.html">Evidence register</a
+        ><a href="./">Open review →</a>
+      </nav>
+      <section>
+        <article>
+          <strong>ORDERLENS &nbsp; / &nbsp; 01</strong>
+          <h1>The totals match. Would you start production?</h1>
+          <p>
+            A machine shop founder has to check every part, price and drawing
+            revision before saying yes to a buyer.
+          </p>
+          <small>Synthetic order · 12 lines · All values in INR</small>
+        </article>
+        <aside>
+          <div><small>Supplier quote</small><b>₹3,90,000</b></div>
+          <div><small>Buyer order</small><b>₹3,90,000</b></div>
+          <div><small>Difference in totals</small><b>₹0</b></div>
+        </aside>
+      </section>
+      <section>
+        <article>
+          <strong>02 &nbsp; / &nbsp; FIELD EVIDENCE</strong>
+          <h2>Who checks the buyer’s order?</h2>
+          <p>
+            Megh Technologies describes a quote check deployed at TOTO India. A
+            customer order arrives and someone has to verify the item codes,
+            quantities and amounts before confirming it.
+          </p>
+          <p>
+            Our intended user is the owner of a small workshop who does this
+            personally in spreadsheets.
+          </p>
+          <small
+            ><a
+              href="https://www.meghtechnologies.com/case-studies/quote-po-matching/"
+              >Megh Technologies case study</a
+            >
+            · Vendor account, larger organization</small
+          >
+        </article>
+        <aside>
+          <b class="accent">4.5 min</b>
+          <p>
+            Moen’s reported order processing time before automation, according
+            to Esker.
+          </p>
+          <small
+            ><a href="https://www.esker.com/en-gb/moen/"
+              >Esker customer story</a
+            >
+            · Different task and company. The time small shops spend on this
+            check remains unmeasured.</small
+          >
+        </aside>
+      </section>
+      <section>
+        <article class="full">
+          <strong>03 &nbsp; / &nbsp; THE COST OF A MISSED CHANGE</strong>
+          <h2>One price cut hides twenty extra parts.</h2>
+          <table>
+            <tr>
+              <th>Part</th>
+              <th>Quote</th>
+              <th>Order</th>
+              <th>Line change</th>
+            </tr>
+            <tr>
+              <td>Drive shaft</td>
+              <td>40 × ₹2,400</td>
+              <td>40 × ₹2,100</td>
+              <td style="color: #bc334b">−₹12,000</td>
+            </tr>
+            <tr>
+              <td>Flange plate</td>
+              <td>80 × ₹600</td>
+              <td>100 × ₹600</td>
+              <td class="accent">+₹12,000</td>
+            </tr>
+            <tr>
+              <td>Motor bracket</td>
+              <td>Rev C</td>
+              <td>Rev D</td>
+              <td>₹0</td>
+            </tr>
+            <tr>
+              <td>Retaining collar</td>
+              <td>RC-05</td>
+              <td>NR-500</td>
+              <td>₹0</td>
+            </tr>
+          </table>
+          <p>
+            The buyer pays the same total but expects more pieces and a
+            different revision. The founder still needs to check production cost
+            and capacity.
+          </p>
+          <small
+            >Synthetic example. ₹24,000 is the sum of absolute line changes.
+            Actual profit impact is unknown.</small
+          >
+        </article>
+      </section>
+      <section>
+        <article>
+          <strong>04 &nbsp; / &nbsp; PRODUCT</strong>
+          <h2>OrderLens shows the rows behind each question.</h2>
+          <p>
+            Paste two tables. A local model pairs differently named parts. Exact
+            arithmetic finds changes. The founder can challenge the pairing and
+            choose what reaches the buyer.
+          </p>
+          <a class="mainlink" href="./">Try the synthetic order →</a>
+        </article>
+        <aside>
+          <div>
+            <strong>QUERY THE BUYER</strong><br />Check the shaft rate and the
+            extra plates.
+          </div>
+          <div>
+            <strong>HOLD INTERNALLY</strong><br />Ask engineering about revision
+            D.
+          </div>
+          <div>
+            <strong>ACCEPT WITH A REASON</strong><br />Verify the collar against
+            the buyer’s catalog.
+          </div>
+        </aside>
+      </section>
+      <section>
+        <article>
+          <strong>05 &nbsp; / &nbsp; TIME SAVED</strong>
+          <h2>What is one review worth?</h2>
+          <p>
+            Try your own workload. Include preparation, checks and drafting in
+            both times.
+          </p>
+          <form>
+            <label
+              >Orders/week<input
+                id="orders"
+                type="number"
+                min="0"
+                value="20" /></label
+            ><label
+              >Manual min<input
+                id="manual"
+                type="number"
+                min="0"
+                value="8" /></label
+            ><label
+              >Assisted min<input
+                id="after"
+                type="number"
+                min="0"
+                value="3" /></label
+            ><label
+              >₹/hour<input id="rate" type="number" min="0" value="900"
+            /></label>
+          </form>
+          <small
+            >Illustrative inputs. A scan that needs retyping can erase the
+            benefit. No human trial has been run.</small
+          >
+        </article>
+        <aside aria-live="polite">
+          <b class="accent" id="minutes">100 min</b>
+          <p>Weekly time saved</p>
+          <b id="value">₹1,500</b>
+          <p>Value of time at the assumed rate</p>
+          <small>Negative values mean the workflow costs time.</small>
+        </aside>
+      </section>
+      <section>
+        <article>
+          <strong>06 &nbsp; / &nbsp; WHY THIS BUILD</strong>
+          <h2>One check a founder can inspect and reverse.</h2>
+          <p>
+            Each pairing can be challenged. A rematch clears old decisions.
+            Private notes stay out of the buyer draft, and the app has no send
+            button.
+          </p>
+          <small
+            >Run it locally with the included model and sample tables. The next
+            test is a timed comparison with real owner-estimators.</small
+          >
+        </article>
+        <aside>
+          <div><b>0</b>paid runtime calls</div>
+          <div><b>20</b>automated checks passed</div>
+          <div><b>1</b>founder with the final say</div>
+        </aside>
+      </section>
+    </main>
+    <script>
+      document.querySelector("form").oninput = () => {
+        let fields = Array.from(document.querySelectorAll("input")),
+          v = fields.map((f) => +f.value),
+          valid = fields.every(
+            (f) => f.value !== "" && +f.value >= 0 && +f.value <= 1e6,
+          ),
+          m = v[0] * (v[1] - v[2]);
+        document.querySelector("#minutes").textContent = valid
+          ? m.toLocaleString("en-IN") + " min"
+          : "—";
+        document.querySelector("#value").textContent = valid
+          ? "₹" + Math.round((m * v[3]) / 60).toLocaleString("en-IN")
+          : "—";
+      };
+    </script>
+  </body>
+</html>

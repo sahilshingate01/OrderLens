@@ -1,0 +1,398 @@
+[
+  {
+    "id": 1,
+    "category": "Event",
+    "family": "HETIC",
+    "claims": "E",
+    "title": "Challenge overview",
+    "url": "https://ai-agents-founders-hetic-26.devpost.com/",
+    "finding": "Founder task, six weights, disclosure and free test route. No separate sponsor track identified."
+  },
+  {
+    "id": 2,
+    "category": "Event",
+    "family": "HETIC",
+    "claims": "E",
+    "title": "Official rules",
+    "url": "https://ai-agents-founders-hetic-26.devpost.com/rules",
+    "finding": "New work in window, 2–4 eligible students, pre-existing components declared. Earlier written time conflicts with update."
+  },
+  {
+    "id": 3,
+    "category": "Event",
+    "family": "HETIC",
+    "claims": "E",
+    "title": "Organizer update",
+    "url": "https://ai-agents-founders-hetic-26.devpost.com/updates/48313-48-hours-left-finalize-your-project-and-submit-it-before-the-deadline",
+    "finding": "First edition. The manager gives the later time and warns about drafts."
+  },
+  {
+    "id": 4,
+    "category": "Event",
+    "family": "HETIC",
+    "claims": "E",
+    "title": "Gallery",
+    "url": "https://ai-agents-founders-hetic-26.devpost.com/project-gallery",
+    "finding": "Unpublished when checked. No basis to count same-event competitors."
+  },
+  {
+    "id": 5,
+    "category": "Winners",
+    "family": "Microsoft",
+    "claims": "W",
+    "title": "Microsoft AI Agents Hackathon 2025",
+    "url": "https://techcommunity.microsoft.com/blog/azuredevcommunityblog/ai-agents-hackathon-2025-%E2%80%93-category-winners-showcase/4415088",
+    "finding": "RiskWise won overall. Apollo won C# and Konveyor won Python. One announcement for all three."
+  },
+  {
+    "id": 6,
+    "category": "Winners",
+    "family": "Google",
+    "claims": "W",
+    "title": "Google Cloud ADK Hackathon",
+    "url": "https://cloud.google.com/blog/products/ai-machine-learning/adk-hackathon-results-winners-and-highlights?hl=en",
+    "finding": "SalesShortcut grand prize, GreenOps APAC, Energy Agent AI North America."
+  },
+  {
+    "id": 7,
+    "category": "Winners",
+    "family": "AWS",
+    "claims": "W",
+    "title": "AWS Hong Kong",
+    "url": "https://aws.amazon.com/local/hongkong/media-highlight/aws-ai-hackathon/",
+    "finding": "The organizer lists an aircraft maintenance bay solution among winners. Distinct event and rubric."
+  },
+  {
+    "id": 8,
+    "category": "Field",
+    "family": "Megh / TOTO",
+    "claims": "P C",
+    "title": "TOTO India implementation",
+    "url": "https://www.meghtechnologies.com/case-studies/quote-po-matching/",
+    "finding": "Direct vendor account of quote versus incoming PO checks. Larger firm. Its PDF support exceeds this build."
+  },
+  {
+    "id": 9,
+    "category": "Field",
+    "family": "KanchanFlow",
+    "claims": "P",
+    "title": "Indian manufacturing workflow",
+    "url": "https://kanchanflow.com/blog/po-matching-process-for-manufacturers-in-india-how-to-check-customer-purchase",
+    "finding": "Check drawing revision and attachments alongside price and quantity. Commercial guidance."
+  },
+  {
+    "id": 10,
+    "category": "Field",
+    "family": "ADSM",
+    "claims": "P",
+    "title": "Singapore order entry checklist",
+    "url": "https://adsm.com.sg/purchase-order-erp-entry-checks/",
+    "finding": "Describes incoming sales orders and duplicate checks before ERP entry. No prevalence estimate."
+  },
+  {
+    "id": 11,
+    "category": "Research",
+    "family": "Order handling study",
+    "claims": "P T",
+    "title": "Order handling RPA case",
+    "url": "https://www.sciencedirect.com/science/article/pii/S2949863525000020",
+    "finding": "Order confirmation work in one company involved substantial manual handling. Adjacent task and different population."
+  },
+  {
+    "id": 12,
+    "category": "Research",
+    "family": "Aalto",
+    "claims": "P",
+    "title": "Incorrect sales orders study",
+    "url": "https://aaltodoc.aalto.fi/server/api/core/bitstreams/b0912f51-2e3e-4ae0-820e-88759cce6f79/content#page=93",
+    "finding": "Investigates downstream delays from incorrect order data. Cannot assign the cost to this app’s use case."
+  },
+  {
+    "id": 13,
+    "category": "Case studies",
+    "family": "Esker / Moen",
+    "claims": "T",
+    "title": "Moen order management",
+    "url": "https://www.esker.com/en-gb/moen/",
+    "finding": "Vendor reports 4.5 to 2.5 minutes in broader order processing. External context only."
+  },
+  {
+    "id": 14,
+    "category": "Case studies",
+    "family": "Conexiom / ADI",
+    "claims": "T",
+    "title": "ADI sales order entry",
+    "url": "https://conexiom.com/case-studies/adi-global-distribution-helps-improve-sales-effectiveness-with-conexiom",
+    "finding": "About five minutes per order before automation. Data entry differs from quote comparison."
+  },
+  {
+    "id": 15,
+    "category": "Case studies",
+    "family": "Conexiom / ADI",
+    "claims": "T",
+    "title": "ADI PDF, same case",
+    "url": "https://conexiom.com/wp-content/uploads/2023/02/ADI-Global-Case-Study-copy.pdf#page=4",
+    "finding": "Duplicate publication of the same intervention. Count once."
+  },
+  {
+    "id": 16,
+    "category": "Case studies",
+    "family": "Esker / Aliaxis",
+    "claims": "T",
+    "title": "Aliaxis order entry",
+    "url": "https://www.esker.com/en-sg/aliaxis/",
+    "finding": "Large differences in order complexity affect time. Vendor success story with selection bias."
+  },
+  {
+    "id": 17,
+    "category": "Government",
+    "family": "Indian MSME ministry",
+    "claims": "P",
+    "title": "Indian MSME annual report 2024–25",
+    "url": "https://www.msme.gov.in/sites/default/files/MSME-ANNUAL-REPORT-2024-25-ENGLISH.pdf#page=33",
+    "finding": "Manufacturing was 20% of registrations including informal micro enterprises on UAP at end-2024. Not addressable market size."
+  },
+  {
+    "id": 18,
+    "category": "Government",
+    "family": "GeM India",
+    "claims": "P",
+    "title": "GeM historic terms",
+    "url": "https://assets-bg.gem.gov.in/resources/upload/shared_doc/gtc/general-te-1675401798.pdf#page=22",
+    "finding": "Shows supply scope and price fields in a procurement context. Version-specific, no legal inference."
+  },
+  {
+    "id": 19,
+    "category": "Government",
+    "family": "Isle of Wight",
+    "claims": "P",
+    "title": "Example public purchase order",
+    "url": "https://www.iow.gov.uk/media/2221/Purchase-order-example/pdf/1466-1472-3614X-Purchasing-and-Payment-Process-June-2017_1.pdf%3Fm%3D1769517000890#page=1",
+    "finding": "Independent document structure check for unit, price, quantity and delivery. Historic example."
+  },
+  {
+    "id": 20,
+    "category": "Social",
+    "family": "Reddit printing thread",
+    "claims": "P C",
+    "title": "Commercial printing discussion",
+    "url": "https://www.reddit.com/r/CommercialPrinting/comments/1yfmj2u/how_do_highervolume_shops_catch_spec_mismatches/",
+    "finding": "Participants describe centralized ownership and existing MIS tools. Counterevidence to adding a separate review tool."
+  },
+  {
+    "id": 21,
+    "category": "Social",
+    "family": "Reddit buyer thread",
+    "claims": "P",
+    "title": "Buyer perspective",
+    "url": "https://www.reddit.com/r/supplychain/comments/1dzbknp",
+    "finding": "Anecdote about price discrepancies. Hospitality buyer, not a machine shop."
+  },
+  {
+    "id": 22,
+    "category": "Social",
+    "family": "Hacker News",
+    "claims": "P",
+    "title": "Small business purchase orders",
+    "url": "https://news.ycombinator.com/item?id=19591327",
+    "finding": "Older account of handling enterprise email POs. No current frequency estimate."
+  },
+  {
+    "id": 23,
+    "category": "Social",
+    "family": "LinkedIn / Arzana",
+    "claims": "P C",
+    "title": "Quote check automation post",
+    "url": "https://www.linkedin.com/posts/bradley-keats_aiinmanufacturing-manufacturing-ordermanagement-activity-7509354108240392193-DmqR",
+    "finding": "Describes checking quote, emailing for corrections and ERP handoff. Promotional source."
+  },
+  {
+    "id": 24,
+    "category": "Social",
+    "family": "QMS2GO",
+    "claims": "P",
+    "title": "Contract review video description",
+    "url": "https://www.youtube.com/watch?v=B_Pd5NxgQoU",
+    "finding": "Indexed description identifies resolving changes before committing. Not a compliance assessment."
+  },
+  {
+    "id": 25,
+    "category": "Competition",
+    "family": "iBE",
+    "claims": "C",
+    "title": "iBE quote validation",
+    "url": "https://www.ibe.net/ai-powered-quote-to-po-validation/",
+    "finding": "Closest commercial functionality across PO and quote. Challenges any first-of-kind claim."
+  },
+  {
+    "id": 26,
+    "category": "Competition",
+    "family": "Simple Manufacturing",
+    "claims": "C",
+    "title": "Contract review system",
+    "url": "https://www.simplemanufacturing.com/contract-reviews/",
+    "finding": "Marketed contract review already covers revisions and prices. Integrated systems may suit larger teams better."
+  },
+  {
+    "id": 27,
+    "category": "Competition",
+    "family": "G2 / Conexiom",
+    "claims": "C",
+    "title": "Conexiom review excerpts",
+    "url": "https://www.g2.com/products/conexiom/reviews?page=2&qs=pros-and-cons",
+    "finding": "A reviewer describes mapping effort alongside reduced entry errors. A few reviews cannot establish prevalence."
+  },
+  {
+    "id": 28,
+    "category": "Open source",
+    "family": "PO Intake Agent",
+    "claims": "C",
+    "title": "PO Intake Agent",
+    "url": "https://github.com/nihalc14/PO-Intake-Agent",
+    "finding": "Existing extraction, matching and reviewer tooling. Adjacent workflow with more document coverage."
+  },
+  {
+    "id": 29,
+    "category": "Open source",
+    "family": "ProcureFlow",
+    "claims": "C",
+    "title": "ProcureFlow",
+    "url": "https://github.com/Fiona1229/procureflow",
+    "finding": "Buyer-side reconciliation. Useful comparator for explaining why the supplier checks earlier."
+  },
+  {
+    "id": 30,
+    "category": "Devpost",
+    "family": "Invoice Guard",
+    "claims": "C",
+    "title": "Invoice Guard",
+    "url": "https://devpost.com/software/genai-for-enterprise",
+    "finding": "Invoice, PO and delivery matching after procurement. Different user and timing. Award status not assumed."
+  },
+  {
+    "id": 31,
+    "category": "Devpost",
+    "family": "PrepOrder Brief",
+    "claims": "C",
+    "title": "PrepOrder Brief",
+    "url": "https://devpost.com/software/preporder-brief",
+    "finding": "Restaurant procurement quote history. Concept comparator only."
+  },
+  {
+    "id": 32,
+    "category": "Patents",
+    "family": "CN111861654A",
+    "claims": "C",
+    "title": "Printed PO processing patent",
+    "url": "https://patents.google.com/patent/CN111861654A/en",
+    "finding": "Prior art around purchase data similarity. A search result is not a patent clearance opinion."
+  },
+  {
+    "id": 33,
+    "category": "Grants",
+    "family": "EU CORDIS",
+    "claims": "P",
+    "title": "FP7 project 229287",
+    "url": "https://cordis.europa.eu/project/id/229287/reporting/pl",
+    "finding": "Historical work on SME manufacturing networks and quotation planning. Does not validate demand."
+  },
+  {
+    "id": 34,
+    "category": "Failure",
+    "family": "Turant Delivery",
+    "claims": "R",
+    "title": "Turant Delivery closure",
+    "url": "https://www.vccircle.com/exclusive-b2b-logistics-startup-turant-delivery-shuts-shop?amp=1",
+    "finding": "Reporting attributes this unrelated logistics closure to funding constraints. Excluded as evidence about demand for order checking."
+  },
+  {
+    "id": 35,
+    "category": "Failure",
+    "family": "Fast Radius",
+    "claims": "R",
+    "title": "Fast Radius bankruptcy record",
+    "url": "https://bankruptcy-proxy-api.dowjones.ai/cases/Delaware_Bankruptcy_Court/1--22-bk-11051/Fast_Radius_Inc/docs/9.pdf#page=3",
+    "finding": "Manufacturing platform failure context only. Filing does not establish a cause relevant to order software."
+  },
+  {
+    "id": 36,
+    "category": "Alternatives",
+    "family": "Ignition",
+    "claims": "A",
+    "title": "US agency pricing survey",
+    "url": "https://www.ignitionapp.com/news/2025-agency-pricing-cashflow-report",
+    "finding": "Commercial survey about agency billing and cash flow. Does not isolate time saved by detecting scope changes."
+  },
+  {
+    "id": 37,
+    "category": "Alternatives",
+    "family": "Reddit agencies",
+    "claims": "A",
+    "title": "Indian client revision discussion",
+    "url": "https://www.reddit.com/r/agencynewbies/comments/1x6e4ym/indiahow_do_you_handle_clients_who_keep_asking/",
+    "finding": "Anecdote that individually small changes accumulate."
+  },
+  {
+    "id": 38,
+    "category": "Alternatives",
+    "family": "ScopeGuard Devpost",
+    "claims": "A",
+    "title": "ScopeGuard",
+    "url": "https://devpost.com/software/scopeguard-3ios5u",
+    "finding": "Direct overlap with a clause-citing, human-reviewed change detector."
+  },
+  {
+    "id": 39,
+    "category": "Alternatives",
+    "family": "ScopeGuard GitHub",
+    "claims": "A",
+    "title": "ScopeGuard source",
+    "url": "https://github.com/MathEnemy/ScopeGuard",
+    "finding": "Public example of scope comparison and response drafting. Possible overlap with other branded projects."
+  },
+  {
+    "id": 40,
+    "category": "Alternatives",
+    "family": "FaultLine",
+    "claims": "A",
+    "title": "Interview bias audit",
+    "url": "https://devpost.com/software/faultline-y2hn39",
+    "finding": "Devpost project already checks customer interviews for bias."
+  },
+  {
+    "id": 41,
+    "category": "Alternatives",
+    "family": "Reddit validation",
+    "claims": "A",
+    "title": "False-positive discussion",
+    "url": "https://www.reddit.com/r/startups/comments/1pvnj89/i_will_not_promote_how_do_you_avoid_false/",
+    "finding": "Founder anecdote motivates disconfirmation, without a measured baseline."
+  },
+  {
+    "id": 42,
+    "category": "Alternatives",
+    "family": "Conveyor",
+    "claims": "A",
+    "title": "Security questionnaire automation",
+    "url": "https://www.conveyor.com/products/security-questionnaire-automation",
+    "finding": "Incumbent with an integrated knowledge library. Real policy answers need validated evidence."
+  },
+  {
+    "id": 43,
+    "category": "Model",
+    "family": "MiniLM",
+    "claims": "M",
+    "title": "Original model card",
+    "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2",
+    "finding": "English sentence similarity, Apache 2.0, 384-dimensional representation."
+  },
+  {
+    "id": 44,
+    "category": "Model",
+    "family": "MiniLM",
+    "claims": "M",
+    "title": "Xenova ONNX conversion",
+    "url": "https://huggingface.co/Xenova/all-MiniLM-L6-v2",
+    "finding": "The packaged quantized conversion derives from the same model."
+  }
+]

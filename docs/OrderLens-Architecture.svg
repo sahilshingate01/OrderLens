@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1320 790" width="1320" height="790" role="img" aria-label="OrderLens architecture, from two tables through local matching, founder review and private output">
+<defs><marker id="end" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6Z" fill="#4260cd"/></marker>
+<style>text{font-family:Arial,sans-serif;fill:#192a47;font-size:18px}.h{font-size:25px;font-weight:700;letter-spacing:-.6px}.step{font-weight:700;fill:#3054dc;font-size:14px;letter-spacing:1.6px}.a{fill:none;stroke:#4260cd;stroke-width:2.5;marker-end:url(#end)}.box{fill:white;stroke:#cfdaec;rx:16}.small{font-size:16px;fill:#576882}</style></defs>
+<rect width="1320" height="790" fill="#f6f8fd"/><text x="59" y="61" class="step">ORDERLENS   /   ARCHITECTURE</text>
+<text x="56" y="115" style="font-size:40px;font-weight:700">How a buyer order becomes a reviewed draft</text>
+<text x="58" y="154">A local web server delivers the app and model. All document processing runs inside the browser.</text>
+<rect class="box" x="58" y="205" width="345" height="175"/><rect class="box" x="486" y="205" width="345" height="175"/><rect class="box" x="914" y="205" width="345" height="175"/>
+<g transform="translate(80,240)"><text class="step">01   /   INPUT</text><text class="h" y="37">Quote + purchase order</text><text y="77">Paste, CSV, TSV or XLSX</text><text y="105">Validate fields and currency</text><text class="small" y="130">Stop on invalid prices or quantities</text></g>
+<g transform="translate(508,240)"><text class="step">02   /   RETRIEVAL</text><text class="h" y="37">Pair the parts</text><text y="77">Exact codes, then descriptions</text><text y="105">MiniLM embeddings via ONNX</text><text class="small" y="130">Exact-only fallback on model failure</text></g>
+<g transform="translate(936,240)"><text class="step">03   /   RULES</text><text class="h" y="37">Check each line</text><text y="77">Compare seven source fields</text><text y="105">Compute totals in minor units</text><text class="small" y="130">Flag repeats and unpaired rows</text></g>
+<path class="a" d="M403 292H482"/><path class="a" d="M831 292H910"/><path class="a" d="M1087 380V479"/>
+<rect class="box" x="914" y="483" width="345" height="174"/><rect x="486" y="483" width="345" height="174" rx="16" fill="#e2eaff" stroke="#708ef0"/><rect class="box" x="58" y="483" width="345" height="174"/>
+<g transform="translate(936,517)"><text class="step">04   /   EVIDENCE</text><text class="h" y="37">Inspect the pairing</text><text y="77">See row numbers and deltas</text><text y="105">Check alternate matches</text><text class="small" y="130">A new pairing clears prior decisions</text></g>
+<g transform="translate(508,517)"><text class="step">05   /   HUMAN CHECKPOINT</text><text class="h" y="37">Founder decides</text><text y="77">Query, hold or accept each flag</text><text y="105">Explain holds and acceptances</text><text class="small" y="130">Confirm the complete decision record</text></g>
+<g transform="translate(80,517)"><text class="step">06   /   OUTPUT</text><text class="h" y="37">Private review record</text><text y="77">Editable buyer questions only</text><text y="105">JSON audit and elapsed time</text><text class="small" y="130">No send or production authorization</text></g>
+<path class="a" d="M914 570H835"/><path class="a" d="M486 570H407"/><path class="a" stroke-dasharray="6 4" d="M974 483V430H658V384"/>
+<text x="695" y="419" class="small">Challenge and recompute</text><path d="M58 703H1259" stroke="#cdd8ea"/>
+<text class="small" x="58" y="748">Storage is optional. Saved snapshots stay in local browser storage. Downloaded files remain under the founder’s control.</text></svg>

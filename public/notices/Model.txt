@@ -1,0 +1,8 @@
+OrderLens bundles the Apache-2.0 licensed sentence-transformers/all-MiniLM-L6-v2 model converted to ONNX and quantized by Xenova.
+Original: https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2
+Conversion: https://huggingface.co/Xenova/all-MiniLM-L6-v2
+File onnx/model_quantized.onnx was renamed model.onnx. No further weight modifications.
+The vocabulary comes from the same Xenova conversion. The tokenizer in this app implements a limited English WordPiece pipeline.
+ONNX Runtime Web 1.22.0 JavaScript and WebAssembly are redistributed under MIT. See ONNXRuntime.txt and ONNXThirdParty.txt.
+Model SHA256 afdb6f1a0e45b715d0bb9b11772f032c399babd23bfc31fed1c170afc848bdb1
+Vocab SHA256 07eced375cec144d27c900241f3e339478dec958f92fddbc551f295c992038a3
