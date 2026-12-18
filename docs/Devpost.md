@@ -60,9 +60,9 @@ At 20 orders a week this would free 100 minutes. At an assumed ₹900 per hour t
 | Matching and buyer draft | TypeScript rules, integer arithmetic and a fixed template. No generative model. | Zero API calls or generated tokens. |
 | Optional evidence explorer | Same local MiniLM for ranking 44 project research abstracts. Separate from order review. | First semantic search uses four corpus batches and one query. Later queries use one batch per page session. |
 | OpenAI ChatGPT / Codex | Development assistance for research, selection, copy, code, tests, packaging and demo scripting. Existing ChatGPT Plus access. | Build time only. No OpenAI product is needed by a user or judge. Build tokens were not metered here. |
-| Kokoro v1.0 int8 | Open-weight Kokoro via kokoro-onnx with the af_heart voice. Synthetic narration for the demo. | Eleven local narration segments, zero agent calls. |
+| Kokoro v1.0 int8 | Open-weight Kokoro via kokoro-onnx with the af_heart voice. Synthetic narration for the demo. | 13 locally narrated segments in the final video, zero agent calls. |
 
-Pre-existing software includes React, TypeScript, Vite, Papa Parse, read-excel-file, ONNX Runtime Web, Inter, Manrope, Lucide, Node, Python, Playwright, Chromium and FFmpeg. Model and runtime notices ship with the project. The research used public web search. The code was created during the challenge window with substantial AI assistance.
+Pre-existing software includes React, TypeScript, Vite, Papa Parse, read-excel-file, ONNX Runtime Web, Inter, Manrope, Lucide, Node, Python, Playwright, Chromium, NumPy, SciPy, @napi-rs/canvas, qrcode and FFmpeg. Model and runtime notices ship with the project. The research used public web search. The code was created during the challenge window with substantial AI assistance.
 
 ## Responsible AI
 
